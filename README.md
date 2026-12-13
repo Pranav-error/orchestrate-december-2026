@@ -1,5 +1,19 @@
 # HackerRank Orchestrate - December 2026
 
+> ## My solution
+>
+> This is my solution to the challenge described below. The submission window closed before I uploaded it, so it has no official score.
+>
+> - **Approach:** a deterministic engine sets the budget amounts. A gpt-5.5 agent with tools writes the rationale, test designs and creative recommendations.
+> - **Run:** 500 of 500 requests decided by the agent with no fallbacks, 1,568 model calls, $38.12.
+> - **My evaluator:** 484 pass, 16 fail. The failures are listed in the solution README.
+> - **Evaluator check:** all 37 of the organizers' worked plans pass, and it catches 88% of deliberately corrupted plans.
+> - **Rebuild the plans without an API key:** `python3 code/main.py --replay`
+>
+> Full write-up, setup and known limits: [`code/README.md`](./code/README.md). Plans: [`output.csv`](./output.csv).
+
+---
+
 ## Are the Campaigns Working?
 
 Build an agent that tells a marketing agency where to spend its clients’ remaining campaign budgets.

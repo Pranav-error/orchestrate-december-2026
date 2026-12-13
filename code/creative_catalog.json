@@ -1,0 +1,1214 @@
+{
+ "_about": "Creative inspection notes written during development by the coding agent from the dataset media (1 fps contact sheets for videos, full images). Times are seconds from the start of the original video. Used by creative.py to cite timestamps and image details; no model calls at run time.",
+ "starbucks/scheduled-pickup-1094349916323568.mp4": {
+  "scenes": [
+   [
+    0,
+    2,
+    "woman raising a green Starbucks iced drink; on-screen “Coffee break? We’ve got you.”"
+   ],
+   [
+    2,
+    4,
+    "hand holding a phone; on-screen “Order ahead in the app”"
+   ],
+   [
+    4,
+    7,
+    "“Pick the time that works for you” with a working pickup-time selector (“3–6 mins or schedule”, ASAP, 11:10–11:15 slot chosen)"
+   ],
+   [
+    7,
+    10,
+    "end card “Download the app and join”"
+   ]
+  ],
+  "product": [
+   4,
+   7,
+   "the pickup-time selector choosing a pickup slot"
+  ],
+  "cta_scene": [
+   2,
+   4,
+   "the phone shot with “Order ahead in the app”"
+  ]
+ },
+ "amazon/grocery-feeding-a-household-1075967455322605.mp4": {
+  "scenes": [
+   [
+    0,
+    3,
+    "presenter at the front door next to Amazon Grocery bags"
+   ],
+   [
+    3,
+    5,
+    "phone showing the Amazon app grocery screen “Low prices, every day.”"
+   ],
+   [
+    5,
+    11,
+    "presenter and children around a shared meal table full of groceries"
+   ],
+   [
+    11,
+    15,
+    "Amazon Grocery bag with “Spend less. Smile more.”"
+   ]
+  ],
+  "product": [
+   3,
+   5,
+   "the Amazon app grocery screen “Low prices, every day.”"
+  ],
+  "cta_scene": [
+   11,
+   15,
+   "the Amazon Grocery bag end card “Spend less. Smile more.”"
+  ]
+ },
+ "amazon/grocery-fiber-staples-1651592216504856.mp4": {
+  "scenes": [
+   [
+    0,
+    3,
+    "presenter at the front door next to Amazon Grocery bags"
+   ],
+   [
+    3,
+    5,
+    "phone showing the Amazon app grocery screen “Low prices, every day.”"
+   ],
+   [
+    5,
+    7,
+    "presenter alone at the kitchen counter with a mug"
+   ],
+   [
+    7,
+    10,
+    "a man drinking a green smoothie in the kitchen"
+   ],
+   [
+    10,
+    11,
+    "presenter alone with the mug again"
+   ],
+   [
+    11,
+    15,
+    "Amazon Grocery bag with “Spend less. Smile more.”"
+   ]
+  ],
+  "product": [
+   3,
+   5,
+   "the Amazon app grocery screen “Low prices, every day.”"
+  ],
+  "cta_scene": [
+   11,
+   15,
+   "the Amazon Grocery bag end card"
+  ]
+ },
+ "jbl/soundgear-sisters-training-1022795287549995.mp4": {
+  "scenes": [
+   [
+    0,
+    4,
+    "forward-facing outdoor running-vest shot with the caption “Signed up for a 5K with my runner sister… accidentally joined training camp”"
+   ],
+   [
+    4,
+    12,
+    "the sisters talking in a hotel room"
+   ],
+   [
+    12,
+    16,
+    "gearing up, caption “…her two seconds later”"
+   ],
+   [
+    16,
+    24,
+    "the sisters opening the blue Soundgear Clips case and putting the clips on"
+   ],
+   [
+    24,
+    30,
+    "JBL run-club event and forward-facing outdoor running selfies"
+   ],
+   [
+    30,
+    36,
+    "on the course; side profile with the blue open-ear clip visible while moving (about 33–35s)"
+   ],
+   [
+    36,
+    54,
+    "running, JBL booth and charm bar, finish"
+   ]
+  ],
+  "product": [
+   16,
+   24,
+   "the blue Soundgear Clips case opened and the clips put on"
+  ],
+  "cta_scene": [
+   33,
+   35,
+   "side profile with the blue open-ear clip visible while running"
+  ]
+ },
+ "jbl/soundgear-sisters-getaway-1148597707925628.mp4": {
+  "scenes": [
+   [
+    0,
+    6,
+    "airport reunion and car ride"
+   ],
+   [
+    6,
+    18,
+    "restaurant, hotel, music festival at night"
+   ],
+   [
+    18,
+    26,
+    "getting ready in the hotel; clips shown in-ear around 24s"
+   ],
+   [
+    26,
+    30,
+    "JBL “Tap to start” kiosk and charm bar"
+   ],
+   [
+    30,
+    42,
+    "next-day outdoor run with the clips, captions “open sound technology” (about 39–40s) and “on these Soundgear Clips” (41s)"
+   ],
+   [
+    42,
+    43,
+    "airport goodbye"
+   ]
+  ],
+  "product": [
+   39,
+   42,
+   "outdoor run with captions “open sound technology” and “on these Soundgear Clips”"
+  ],
+  "cta_scene": [
+   26,
+   28,
+   "the JBL “Tap to start” kiosk"
+  ]
+ },
+ "stripe/share-a-payment-link-1683921193299585.mp4": {
+  "scenes": [
+   [
+    0,
+    6,
+    "creator talking to camera with captions"
+   ],
+   [
+    6,
+    12,
+    "Payment Links dashboard: “Create a checkout page in a few clicks”, adding a 60-minute consulting product"
+   ],
+   [
+    12,
+    18,
+    "checkout preview and the embeddable buy button"
+   ],
+   [
+    18,
+    21,
+    "the link added to a phone bio"
+   ],
+   [
+    21,
+    26,
+    "checkout showing card, AU BECS Direct Debit, WeChat and Alipay payment methods"
+   ],
+   [
+    26,
+    33,
+    "payments dashboard"
+   ],
+   [
+    33,
+    46,
+    "creator to camera; Stripe logo at the end"
+   ]
+  ],
+  "product": [
+   21,
+   26,
+   "the example checkout with a visible payment-method list"
+  ],
+  "cta_scene": [
+   6,
+   12,
+   "“Create a checkout page in a few clicks” in the Payment Links dashboard"
+  ]
+ },
+ "stripe/get-paid-without-code-956203527035969.mp4": {
+  "scenes": [
+   [
+    0,
+    6,
+    "purple title cards “Now that you can build faster” / “Launch sooner with Stripe”"
+   ],
+   [
+    6,
+    10,
+    "dashboard menu opening to Invoice / Subscription / Payment link"
+   ],
+   [
+    10,
+    16,
+    "adding a $15.00 Lora.app product and clicking “Create link”"
+   ],
+   [
+    16,
+    18,
+    "chat “do we have a link to share?” answered with the payment link"
+   ],
+   [
+    18,
+    20,
+    "“Payment Received!” notifications"
+   ],
+   [
+    20,
+    26,
+    "“Start selling in minutes with payment links”, Stripe end card"
+   ]
+  ],
+  "product": [
+   14,
+   18,
+   "the “Create link” click and the shared payment link"
+  ],
+  "cta_scene": [
+   18,
+   20,
+   "the “Payment Received!” notifications"
+  ]
+ },
+ "hersheys/creme-bars-15s-1419606686685883.mp4": {
+  "scenes": [
+   [
+    0,
+    3,
+    "a train rider holding and biting a Hershey’s Creme Bar on a subway car"
+   ],
+   [
+    3,
+    8,
+    "other riders on the train; a rider holds up the bar at 7s"
+   ],
+   [
+    8,
+    12,
+    "rider hanging upside down and a platform dancer"
+   ],
+   [
+    12,
+    15,
+    "end card: hands holding Salted Caramel Creme and Affogato bars, “New Hershey’s Creme Bars”"
+   ]
+  ],
+  "product": [
+   0,
+   3,
+   "the train rider visibly holding the Creme Bar"
+  ],
+  "cta_scene": [
+   12,
+   15,
+   "the “New Hershey’s Creme Bars” end card with both wrappers"
+  ]
+ },
+ "hersheys/creme-bars-6s-1071196952278470.mp4": {
+  "scenes": [
+   [
+    0,
+    1,
+    "hand holding a Salted Caramel Creme bar with a legible wrapper over a blurred train"
+   ],
+   [
+    1,
+    3,
+    "hand holding the Affogato bar"
+   ],
+   [
+    3,
+    6,
+    "dancers on a dark train car, “New Hershey’s Creme Bars” title"
+   ]
+  ],
+  "product": [
+   0,
+   1,
+   "the legible Salted Caramel Creme wrapper"
+  ],
+  "cta_scene": [
+   4,
+   6,
+   "the “New Hershey’s Creme Bars” title"
+  ]
+ },
+ "samsung/fold8-quick-share-2640137879781161.mp4": {
+  "scenes": [
+   [
+    0,
+    2,
+    "“Samsung presents switchers” cast on a sofa"
+   ],
+   [
+    2,
+    8,
+    "cast discussion"
+   ],
+   [
+    8,
+    9,
+    "a hand opening the Fold8"
+   ],
+   [
+    9,
+    11,
+    "Quick Share on the unfolded Fold8 screen"
+   ],
+   [
+    11,
+    13,
+    "cast reaction"
+   ],
+   [
+    13,
+    15,
+    "“The all-new Galaxy Z Fold8 Ultra | Fold8 with Quick Share” product shot, Samsung end card"
+   ]
+  ],
+  "product": [
+   9,
+   11,
+   "Quick Share shown on the unfolded Fold8 screen"
+  ],
+  "cta_scene": [
+   13,
+   14,
+   "the Fold8 product shot with “with Quick Share”"
+  ]
+ },
+ "samsung/fold8-keep-group-chats-1127073049896464.mp4": {
+  "scenes": [
+   [
+    0,
+    3,
+    "“Samsung presents switchers” cast-led opening"
+   ],
+   [
+    3,
+    12,
+    "cast discussion about group chats"
+   ],
+   [
+    12,
+    14,
+    "“The all-new Galaxy Z Fold8 Ultra | Fold8 with RCS Messaging” product shot"
+   ],
+   [
+    14,
+    15,
+    "Samsung end card"
+   ]
+  ],
+  "product": [
+   12,
+   14,
+   "the Fold8 product shot with “with RCS Messaging”"
+  ],
+  "cta_scene": [
+   12,
+   14,
+   "the Fold8 product shot"
+  ]
+ },
+ "lovable/tools-that-fit-15s-2671352843267916.mp4": {
+  "scenes": [
+   [
+    0,
+    1,
+    "“Still sorting shifts in the group chat?” over the original group-chat messages (“Anyone take my Thu close?”, “Running 10 late”)"
+   ],
+   [
+    1,
+    6,
+    "typing the prompt “Create a shared shift schedule with attendance and leave”"
+   ],
+   [
+    6,
+    10,
+    "the generated weekly shift schedule with attendance and time off"
+   ],
+   [
+    10,
+    12,
+    "“One schedule the whole team can see” over the populated schedule"
+   ],
+   [
+    12,
+    15,
+    "“Build what you need with Lovable” end card"
+   ]
+  ],
+  "product": [
+   6,
+   10,
+   "the populated weekly shift schedule"
+  ],
+  "cta_scene": [
+   10,
+   12,
+   "“One schedule the whole team can see”"
+  ]
+ },
+ "github/automate-release-notes-1123269653856922.mp4": {
+  "scenes": [
+   [
+    0,
+    1,
+    "headline “Put repetitive work on auto-repeat.” over the Automations screen"
+   ],
+   [
+    1,
+    3,
+    "cursor clicks “New automation”"
+   ],
+   [
+    3,
+    6,
+    "the automation setup dialog with trigger fields (weekly schedule)"
+   ],
+   [
+    6,
+    9,
+    "the agent working on merged PRs"
+   ],
+   [
+    9,
+    12,
+    "the generated release-notes draft with its Highlights section"
+   ]
+  ],
+  "product": [
+   9,
+   12,
+   "the generated release-notes draft with its Highlights section"
+  ],
+  "cta_scene": [
+   3,
+   6,
+   "the automation setup dialog and its trigger fields"
+  ]
+ },
+ "github/one-patch-every-repo-1029248403561261.mp4": {
+  "scenes": [
+   [
+    0,
+    1,
+    "headline “A single change, scaled across the stack.”"
+   ],
+   [
+    1,
+    4,
+    "choosing repositories (release-dashboard, release-api) in the Copilot app"
+   ],
+   [
+    4,
+    8,
+    "typing one change request across both repos"
+   ],
+   [
+    8,
+    12,
+    "the agent working through the change"
+   ],
+   [
+    12,
+    15,
+    "pull requests prepared in each repository"
+   ]
+  ],
+  "product": [
+   12,
+   15,
+   "the change landing as pull requests in each repository"
+  ],
+  "cta_scene": [
+   1,
+   4,
+   "selecting both repositories for one change"
+  ]
+ },
+ "cursor/demo-first-review-1533986461599660.mp4": {
+  "scenes": [
+   [
+    0,
+    4,
+    "presenter at a laptop, wide shot"
+   ],
+   [
+    4,
+    10,
+    "close-up talking to camera"
+   ],
+   [
+    10,
+    16,
+    "back at the laptop, wide shot"
+   ],
+   [
+    16,
+    23,
+    "close-up talking to camera"
+   ],
+   [
+    23,
+    26,
+    "Cursor logo end card"
+   ]
+  ],
+  "product": [
+   10,
+   16,
+   "presenter working at the laptop"
+  ],
+  "cta_scene": [
+   23,
+   26,
+   "Cursor end card"
+  ]
+ },
+ "cursor/review-agent-work-faster-1594766782215046.mp4": {
+  "scenes": [
+   [
+    0,
+    3,
+    "a second engineer in a green sweater at the table (discussion shot, laptop out of frame)"
+   ],
+   [
+    3,
+    7,
+    "close-up of the presenter"
+   ],
+   [
+    7,
+    10,
+    "presenter visibly at an open laptop"
+   ],
+   [
+    10,
+    13,
+    "close-up"
+   ],
+   [
+    13,
+    17,
+    "presenter at the open laptop"
+   ],
+   [
+    17,
+    21,
+    "close-ups"
+   ],
+   [
+    21,
+    25,
+    "presenter at the open laptop"
+   ],
+   [
+    25,
+    28,
+    "Cursor logo end card"
+   ]
+  ],
+  "product": [
+   7,
+   10,
+   "the presenter at an open laptop"
+  ],
+  "cta_scene": [
+   25,
+   28,
+   "Cursor end card"
+  ]
+ },
+ "cadbury/secret-santa-jeff-6s-1654608049659933.mp4": {
+  "scenes": [
+   [
+    0,
+    1,
+    "Cadbury Secret Santa Postal Service booth opening"
+   ],
+   [
+    1,
+    5,
+    "the presenter at the live postal booth holding a purple board “Send a free gift secretly”, Postal Service sign above"
+   ],
+   [
+    5,
+    6,
+    "Cadbury Secret Santa end card"
+   ]
+  ],
+  "product": [
+   1,
+   5,
+   "the purple “Send a free gift secretly” board under the Postal Service sign"
+  ],
+  "cta_scene": [
+   1,
+   5,
+   "the gift-message board"
+  ]
+ },
+ "cadbury/secret-santa-shushing-santa-10s-4489686971290814.mp4": {
+  "scenes": [
+   [
+    0,
+    1,
+    "silent graphic: “Send a free gift secretly to someone special.” and “Search Cadbury Secret Santa” on purple"
+   ],
+   [
+    1,
+    5,
+    "a shushing Santa slides in"
+   ],
+   [
+    5,
+    10,
+    "shushing Santa centred with the gift line and search line"
+   ]
+  ],
+  "product": [
+   0,
+   1,
+   "the gift promise and “Search Cadbury Secret Santa” line"
+  ],
+  "cta_scene": [
+   0,
+   1,
+   "the “Search Cadbury Secret Santa” line"
+  ]
+ },
+ "red-bull/festive-plans-1-1141689365129194.mp4": {
+  "scenes": [
+   [
+    0,
+    3,
+    "illustrated party: people and reindeer dancing with Red Bull cans"
+   ],
+   [
+    3,
+    4,
+    "a reindeer drinking a can"
+   ],
+   [
+    4,
+    6,
+    "Red Bull and Red Bull Pink cans in a sleigh, “Red Bull gives you wiiings.”"
+   ]
+  ],
+  "product": [
+   4,
+   6,
+   "the multipack cans (Red Bull and Red Bull Pink) in the sleigh"
+  ],
+  "cta_scene": [
+   4,
+   6,
+   "“Red Bull gives you wiiings.”"
+  ]
+ },
+ "red-bull/festive-plans-2-4732549503647523.mp4": {
+  "scenes": [
+   [
+    0,
+    3,
+    "illustrated party with dancing reindeer and Red Bull cans"
+   ],
+   [
+    3,
+    4,
+    "a reindeer drinking a can"
+   ],
+   [
+    4,
+    6,
+    "Red Bull and Red Bull Pink cans in a sleigh, “Red Bull gives you wiiings.”"
+   ]
+  ],
+  "product": [
+   4,
+   6,
+   "the cans in the sleigh"
+  ],
+  "cta_scene": [
+   4,
+   6,
+   "the tagline end card"
+  ]
+ },
+ "att/bring-your-phone-video-1001434886017838.mp4": {
+  "scenes": [
+   [
+    0,
+    1,
+    "AT&T globe"
+   ],
+   [
+    1,
+    4,
+    "“Same phones. New plan.”"
+   ],
+   [
+    4,
+    6,
+    "a hand fanning four phones"
+   ],
+   [
+    6,
+    8,
+    "“Learn how to get AT&T unlimited starting at”"
+   ],
+   [
+    8,
+    12,
+    "“$25/mo per line for 4 lines” with four hands holding phones"
+   ]
+  ],
+  "product": [
+   8,
+   12,
+   "the $25/mo per line for 4 lines price card"
+  ],
+  "cta_scene": [
+   4,
+   6,
+   "four phones fanned in one hand"
+  ]
+ },
+ "barnes-and-noble/calico-critters-cozy-cottage-1540755104503237.mp4": {
+  "scenes": [
+   [
+    0,
+    2,
+    "Calico Critters Red Roof Cozy Cottage outdoors"
+   ],
+   [
+    2,
+    4,
+    "a boy playing with the cottage"
+   ],
+   [
+    4,
+    5,
+    "a girl with the cottage"
+   ],
+   [
+    5,
+    7,
+    "the cottage and figures outdoors"
+   ],
+   [
+    7,
+    10,
+    "inside rooms: bed and bath furniture"
+   ],
+   [
+    10,
+    12,
+    "girl holding a rabbit figure"
+   ],
+   [
+    12,
+    15,
+    "box shot “Red Roof Cozy Cottage Starter Home”"
+   ]
+  ],
+  "product": [
+   12,
+   15,
+   "the Cozy Cottage box shot"
+  ],
+  "cta_scene": [
+   2,
+   4,
+   "a child playing with the cottage (size cue)"
+  ]
+ },
+ "barnes-and-noble/calico-critters-country-home-1589523562945412.mp4": {
+  "scenes": [
+   [
+    0,
+    5,
+    "the Red Roof Country Home exterior and opened rooms"
+   ],
+   [
+    5,
+    8,
+    "a child’s hands placing figures inside the house (size cue), “Each set sold separately”"
+   ],
+   [
+    8,
+    21,
+    "figures, piano and Christmas scenes"
+   ],
+   [
+    21,
+    24,
+    "the lit house at night"
+   ],
+   [
+    24,
+    26,
+    "window scene"
+   ],
+   [
+    26,
+    27,
+    "a girl holding a figure"
+   ],
+   [
+    27,
+    30,
+    "box shot “Red Roof Country Home Gift Set”"
+   ]
+  ],
+  "product": [
+   27,
+   30,
+   "the Country Home gift-set box"
+  ],
+  "cta_scene": [
+   5,
+   8,
+   "a child’s hands placing figures inside the house"
+  ]
+ },
+ "bose/coastal-quietcomfort-headphones-4530401040552792.mp4": {
+  "scenes": [
+   [
+    0,
+    2,
+    "“Coastal limited-edition collection” product shot of headphones and earbuds"
+   ],
+   [
+    2,
+    6,
+    "model in denim with “Soak up epic sound”"
+   ],
+   [
+    6,
+    8,
+    "“QuietComfort Headphones (2nd Gen)”"
+   ],
+   [
+    8,
+    9,
+    "headphones resting on a denim jacket"
+   ],
+   [
+    9,
+    13,
+    "profile with windswept hair, Bose logo"
+   ]
+  ],
+  "product": [
+   0,
+   2,
+   "the Coastal collection product shot"
+  ],
+  "cta_scene": [
+   6,
+   8,
+   "“QuietComfort Headphones (2nd Gen)” label"
+  ]
+ },
+ "ikea/free-kit-family-context-1336231831609815.jpg": {
+  "detail": "a woman holding a drill with arms crossed, a toddler playing on the floor beside an unanchored white dresser; headline “Anchoring furniture keeps homes safer”",
+  "element": "image",
+  "change": "Show the dresser with the wall-anchoring kit visibly attached behind it, keeping the headline and the family context"
+ },
+ "ikea/wall-anchoring-general-959169843241535-preview-1881889356124209.jpg": {
+  "detail": "a white dresser tipping forward with drawers open and objects falling, a woman beside it; headline “Anchoring furniture keeps homes safer”",
+  "element": "image",
+  "change": "Add the dresser model-check caption next to the tipping dresser so viewers check their model before requesting a kit"
+ },
+ "ikea/wall-anchoring-dresser-1642332730796213.jpg": {
+  "detail": "the tilted dresser with open drawers and falling objects next to a woman; headline “Anchoring furniture keeps homes safer”",
+  "element": "image",
+  "change": "Add a written model-check line beside the tilted dresser"
+ },
+ "ikea/wall-anchoring-family-safety-1471885648118788-preview-1642332730796213.jpg": {
+  "detail": "the tilted dresser with open drawers and falling objects; headline “Anchoring furniture keeps homes safer”",
+  "element": "image",
+  "change": "Add a written model-check line beside the tilted dresser"
+ },
+ "target/airpods-max-sound-waves-3648227128660176.jpg": {
+  "detail": "AirPods Max 2 in starlight with rainbow sound-wave arcs",
+  "element": "image",
+  "change": "Show the AirPods Max 2 with a holiday pickup-date line under the product"
+ },
+ "target/apple-watch-series-12-1413050974101019.jpg": {
+  "detail": "two Apple Watch Series 12 on Milanese loops with “The most accurate heart rate sensing in a wearable.” and a red “New” tag",
+  "element": "headline",
+  "change": "Lead with the holiday pickup promise above the watch, keeping the heart-rate line as the subhead"
+ },
+ "target/airpods-max-product-still-1136690552479592.jpg": {
+  "detail": "a pair of white AirPods on a white background",
+  "element": "image",
+  "change": "Add the holiday pickup promise next to the product"
+ },
+ "target/apple-holiday-assortment-1332346628909092.jpg": {
+  "detail": "“Give the gift of whoa!” grid of iPhones, iPad keyboard and AirTag",
+  "element": "image",
+  "change": "Feature one product in the grid instead of the assortment"
+ },
+ "chagee/tiramisu-teas-1-1714832280077078-01.jpg": {
+  "detail": "a single Da Hong Pao milk tea with a silky cocoa-dusted cap, annotated “layered, creamy, indulgent”",
+  "element": "cup count",
+  "change": "Show the single cocoa-capped cup with the pickup cue, keeping the annotations"
+ },
+ "chagee/tiramisu-teas-1-1714832280077078-02.jpg": {
+  "detail": "two cups side by side: the Matcha Latte with a green-topped cap and the Da Hong Pao with Cap",
+  "element": "cup count",
+  "change": "Keep both matcha presentations together and add the pickup line"
+ },
+ "chagee/tiramisu-teas-1-1714832280077078-03.jpg": {
+  "detail": "a single patterned Da Hong Pao milk tea cup",
+  "element": "cup count",
+  "change": "Test a two-cup version of this still"
+ },
+ "chagee/tiramisu-teas-2-1891550318706123-01.jpg": {
+  "detail": "a single Da Hong Pao milk tea with a cocoa-dusted cap",
+  "element": "cup count",
+  "change": "Test a two-cup version of this still"
+ },
+ "chagee/tiramisu-teas-2-1891550318706123-02.jpg": {
+  "detail": "the matcha and Da Hong Pao cups side by side",
+  "element": "cup count",
+  "change": "Test a single-cup version of this still"
+ },
+ "chagee/tiramisu-teas-2-1891550318706123-03.jpg": {
+  "detail": "a single patterned Da Hong Pao cup",
+  "element": "cup count",
+  "change": "Test a two-cup version of this still"
+ },
+ "postman/api-platform-finserv-guide-4126846444292440.jpg": {
+  "detail": "cover “Platform Engineering for Financial Services: From API Sprawl to Governed by Default”, headline “A faster way to tame API sprawl.”, button “Read the guide”",
+  "element": "first line",
+  "change": "Open with a first line aimed at platform engineering leads in financial services, keeping the cover and button"
+ },
+ "postman/api-platform-guide-908447204974668.jpg": {
+  "detail": "general cover “API Platform Engineering: From API Sprawl to Governed by Default”, headline “A faster way to tame API sprawl.”, button “Read the guide”",
+  "element": "first line",
+  "change": "Open with a first line aimed at platform engineering leads, keeping the general cover and button"
+ },
+ "nike/air-monarch-on-and-off-field-1362780035846833.jpg": {
+  "detail": "a white Air Monarch IV with a navy Swoosh and navy outsole trim, side view",
+  "element": "image",
+  "change": "Add an on-foot size cue next to the white shoe, keeping the same white SKU display"
+ },
+ "nike/air-monarch-work-3422506447952881.jpg": {
+  "detail": "an all-black Air Monarch IV with a black Swoosh, side view",
+  "element": "image",
+  "change": "Add an on-foot size cue next to the black shoe, keeping the same SKU display"
+ },
+ "renault/discover-kangoo-28046608111677272.jpg": {
+  "detail": "a white Renault Kangoo Van in studio with the label “Renault Kangoo Van” (the generic van, not the E-Tech trim)",
+  "element": "image",
+  "change": "Show the exact Kangoo E-Tech Electric trim and its label in the artwork"
+ },
+ "renault/kangoo-electric-test-drive-958576530566999.jpg": {
+  "detail": "a white Renault Kangoo E-Tech Electric parked outside a building, labelled “Renault Kangoo E-Tech Electric”",
+  "element": "copy line",
+  "change": "Ask in the caption how the E-Tech Electric fits a delivery route, keeping the E-Tech artwork"
+ },
+ "ramp/ai-cost-ownership-2699190287187759.jpg": {
+  "detail": "“AI costs. Clearer ownership.” with “See spend by team, project or key where available” over a $884K weekly spend card for Claude Opus 4.6",
+  "element": "image",
+  "change": "Show a team / project / key ownership breakdown in the spend card instead of a single model total"
+ },
+ "ramp/ai-spend-visibility-29895819873336825.jpg": {
+  "detail": "“AI spend changed. Know why.” with “Trace changes by provider and model” over an AI token spend dashboard (Cursor $1,090, 2.46B output tokens)",
+  "element": "image",
+  "change": "Label the dashboard rows by provider and model so the trace dimension is explicit"
+ },
+ "square/merchant-payment-setup-1430259711995845.jpg": {
+  "detail": "“Easy to set up. Ready to sell.” over a blurred, busy café counter",
+  "element": "image",
+  "change": "Replace the motion-blurred café with a clear shot of the payment set-up screen"
+ },
+ "square/stored-card-invoice-workflow-1035355455972728.jpg": {
+  "detail": "“Switch to Square and get paid faster.” with customers paying at a Square terminal in a bar",
+  "element": "headline",
+  "change": "Name the stored-card invoice step in the headline"
+ },
+ "ford-pro-uk/e-transit-custom-grant-1446723580690528.jpg": {
+  "detail": "an E-Transit Custom van being unloaded at night, “Clock in, fully charged”, “Discover more today”",
+  "element": "peer idea",
+  "change": "Lead with the working vehicle in use and a direct booking line"
+ },
+ "ford-pro-uk/ranger-72-hour-test-drive-1346224535237521.jpg": {
+  "detail": "an orange Ranger Plug-in Hybrid in a landscape with “Do more. Book a 72hr test drive.”",
+  "element": "peer idea",
+  "change": "Put the specific test-drive offer in the headline"
+ },
+ "flipkart/apparel-first-order-2747340085716616.jpg": {
+  "detail": "a model in a black Nike polo on white",
+  "element": "copy line",
+  "change": "Keep the polo image and test a first line naming the first-order offer"
+ },
+ "flipkart/pet-accessory-first-order-4829636330599991.jpg": {
+  "detail": "a red twist-disc product shot on white",
+  "element": "copy line",
+  "change": "Keep the product shot and test a first line naming the first-order offer"
+ },
+ "amul/nashik-scooping-parlour-1931441694681199.jpg": {
+  "detail": "Amul Ice-cream Parlour storefront with “Your favourite flavours, now closer to you.” and a footer address in Waluj Mahanagar, Sambhajinagar",
+  "element": "image",
+  "change": "Use the top crop of the storefront photo without the other store’s address footer"
+ },
+ "amul/parbhani-parlour-1705825387657865.jpg": {
+  "detail": "red Amul parlour kiosk with “All of Amul. All in one place.” and “Amul parlour now open at Vidya Nagar, Nandkheda Road, Parbhani”",
+  "element": "image",
+  "change": "Keep the kiosk and test a shorter address line"
+ },
+ "apple/android-trade-in-1059952120380116.jpg": {
+  "detail": "a dark (black) iPhone front and back hero",
+  "element": "image",
+  "change": "Keep the dark device hero and add the trade-in value line"
+ },
+ "apple/iphone-trade-in-1446205074020714.jpg": {
+  "detail": "a light silver iPhone front and back hero",
+  "element": "image",
+  "change": "Keep the silver device hero and add the trade-in value line"
+ },
+ "nvidia/ai-factory-build-1713723466935127.jpg": {
+  "detail": "an engineer sliding a gold compute tray into a rack in a long data-centre aisle",
+  "element": "image",
+  "change": "Add the guide cover next to the rack image"
+ },
+ "nvidia/ai-factory-roi-1124811817134233.jpg": {
+  "detail": "an empty data-centre aisle with gold compute trays",
+  "element": "image",
+  "change": "Add a person and the guide cover to the aisle shot"
+ },
+ "puma/app-early-access-1829335934289583.jpg": {
+  "detail": "two models in PUMA track wear in a styled room, no app shown",
+  "element": "image",
+  "change": "Show the PUMA app early-access screen in the image"
+ },
+ "puma/app-exclusive-drops-1080446293931056.jpg": {
+  "detail": "a model in a PUMA track jacket looking at a phone",
+  "element": "image",
+  "change": "Show the app drop screen on the phone"
+ },
+ "meesho/first-order-offer-953573607005202.jpg": {
+  "detail": "a red-and-gold children’s lehenga set on white",
+  "element": "copy line",
+  "change": "Test a first-order delivery line the client can offer"
+ },
+ "meesho/returning-shopper-offer-1452758810354364.jpg": {
+  "detail": "purple and gold party balloons",
+  "element": "copy line",
+  "change": "Test a returning-shopper offer line"
+ },
+ "draftkings/battle-royale-app-1697032385453118.jpg": {
+  "detail": "“Introducing Battle Royale” logo on black with responsible-gaming text",
+  "element": "headline",
+  "change": "Add the prize and entry price to the headline"
+ },
+ "draftkings/football-season-app-1321092556798997.jpg": {
+  "detail": "“This player won $50,000 with one $3 lineup” with a winning lineup card",
+  "element": "headline",
+  "change": "Lead with the $3 entry and the lineup card"
+ },
+ "dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg": {
+  "detail": "a woman holding a dark-red Stack Leatherette case in hand with the camera cutout visible",
+  "element": "image",
+  "change": "Keep the dark-red in-hand photo with the camera cutout and add a size cue"
+ },
+ "dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-01.jpg": {
+  "detail": "gallery card 1: several case colours fanned out (“Stack Leatherette — A Finer Way To Stack”); card 3: dark-red case in hand with the camera cutout",
+  "element": "gallery order",
+  "change": "Start the gallery on the dark-red in-hand card (card 3) instead of the colour fan"
+ },
+ "anker-soundcore/aeroclip-open-ear-lifestyle-preview-1018299103893792.jpg": {
+  "detail": "close-up of an open-ear clip worn on the ear (Anker Soundcore AeroClip)",
+  "element": "peer idea",
+  "change": "an opening close-up of the clip on the ear"
+ },
+ "anker-soundcore/aeroclip-reviewer-call-clarity-preview-2595000334340609.jpg": {
+  "detail": "a reviewer holding the clip toward the camera, caption “The Anker…”",
+  "element": "peer idea",
+  "change": "a reviewer holding the product to camera"
+ },
+ "best-buy/garmin-holiday-smartwatch-gift-2496253980905304.jpg": {
+  "detail": "“Save $250” over a Garmin Fenix watch on a yellow price tag with holiday ornaments",
+  "element": "peer idea",
+  "change": "a price-tag frame with the saving in the headline"
+ },
+ "new-balance/holiday-footwear-in-store-29554070647538336.jpg": {
+  "detail": "“Up to 40% off select styles” over three New Balance gift bags",
+  "element": "peer idea",
+  "change": "a gift-bag holiday frame with the discount headline"
+ },
+ "google-pixel/hilight-messaging-feature-preview-1961730711459941.jpg": {
+  "detail": "a phone edge with a message bubble “You’re glowing”",
+  "element": "peer idea",
+  "change": "a single message bubble on the device as the opening frame"
+ },
+ "dunkin/app-linked-breakfast-bundle-preview-3066598337020872.jpg": {
+  "detail": "a creator biting a croissant sandwich with an iced Dunkin’ drink, caption “trying Dunkin’s $6 Meal Deal”",
+  "element": "peer idea",
+  "change": "a creator-style first-person tasting shot with the price in the caption"
+ },
+ "gong-cha-vietnam/mint-series-drinks-preview-1803877917548951.jpg": {
+  "detail": "three mint drinks with cookie toppings and the script word “Mint”",
+  "element": "peer idea",
+  "change": "a three-drink lineup with one flavour word"
+ },
+ "lindt/christmas-gifts-delivered-1155160400293009.jpg": {
+  "detail": "“Chocolate Gifts Delivered to your Door” over a Lindt Christmas tree with wrapped gifts",
+  "element": "peer idea",
+  "change": "the delivery promise as the headline over a gift scene"
+ },
+ "linkedin/designed-to-work-1117316390974202.jpg": {
+  "detail": "a man tumbling off a chair with a laptop, “Cut the bull$pend.”",
+  "element": "peer idea",
+  "change": "a humorous one-line headline over a workplace moment"
+ },
+ "linkedin/views-without-conversions-1132163459198338.jpg": {
+  "detail": "a woman reacting at a desk, “Cut the bull$pend.”",
+  "element": "peer idea",
+  "change": "a humorous one-line headline over a workplace moment"
+ },
+ "att/bring-your-phone-still-1448495016928983.jpg": {
+  "detail": "“AT&T unlimited starting at $25/mo per line for 4 lines” with four hands holding different phones",
+  "element": "image",
+  "change": "Keep the four hands holding their own phones and move the price line to the top"
+ },
+ "bose/coastal-sport-open-earbuds-2400310990780695.jpg": {
+  "detail": "“Flex a cool hue” with blue Sport Open Earbuds worn by a man, plus an ear close-up",
+  "element": "image",
+  "change": "Lead with the ear close-up of the blue earbud"
+ }
+}

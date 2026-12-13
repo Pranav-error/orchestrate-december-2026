@@ -1,0 +1,113 @@
+{
+ "_about": "Creative-requirement verdicts the coding agent reached by viewing the dataset media during development. Used only as evaluation labels: the evaluator reports how often the agent's visual check agrees. They do not change any plan.",
+ "reviews": [
+  {
+   "requirement": "team, project or key-level ownership breakdown",
+   "ad": "ad_54",
+   "complies": true,
+   "evidence": "Artwork reads “AI costs. Clearer ownership.” with “See spend by team, project or key where available”; CTA Learn More."
+  },
+  {
+   "requirement": "team, project or key-level ownership breakdown",
+   "ad": "ad_55",
+   "complies": false,
+   "evidence": "Artwork traces spend “by provider and model”, not by team, project or key; CTA is Request a demo, not Learn More."
+  },
+  {
+   "requirement": "provider and model as the dimensions",
+   "ad": "ad_55",
+   "complies": true,
+   "evidence": "Artwork reads “AI spend changed. Know why.” and “Trace changes by provider and model”; CTA Request a demo."
+  },
+  {
+   "requirement": "provider and model as the dimensions",
+   "ad": "ad_54",
+   "complies": false,
+   "evidence": "Artwork uses team, project or key ownership, not provider and model; CTA Learn More instead of Request a demo."
+  },
+  {
+   "requirement": "Use a single served cocoa-topped cup",
+   "ad": "ad_102",
+   "complies": true,
+   "evidence": "Image 01 shows one Da Hong Pao milk tea with a silky cocoa-dusted cap and a tea inset; no matcha hero."
+  },
+  {
+   "requirement": "Use a single served cocoa-topped cup",
+   "ad": "ad_101",
+   "complies": false,
+   "evidence": "Image 02 shows two served cups with the green matcha latte as hero."
+  },
+  {
+   "requirement": "Use the silent graphic cut",
+   "ad": "ad_23",
+   "complies": true,
+   "evidence": "Silent graphic cut: at 00:00 the card shows “Send a free gift secretly to someone special.” and “Search Cadbury Secret Santa”."
+  },
+  {
+   "requirement": "Use the silent graphic cut",
+   "ad": "ad_21",
+   "complies": false,
+   "evidence": "Opens on the live postal booth with a performer (00:00–00:01), which this booking excludes."
+  },
+  {
+   "requirement": "Start on the card showing several case colors",
+   "ad": "ad_33",
+   "complies": true,
+   "evidence": "Full 8-card gallery: card 1 fans several case colours, card 3 shows the dark-red case in hand."
+  },
+  {
+   "requirement": "Start on the card showing several case colors",
+   "ad": "ad_34",
+   "complies": false,
+   "evidence": "Single stand-alone in-hand tile (card 3 only), not the gallery."
+  },
+  {
+   "requirement": "accepts exactly one image",
+   "ad": "ad_34",
+   "complies": true,
+   "evidence": "One image: a real hand holding the dark-red case with the camera cutout visible."
+  },
+  {
+   "requirement": "accepts exactly one image",
+   "ad": "ad_33",
+   "complies": false,
+   "evidence": "Eight-image gallery opening on the multi-colour cover, which is not the accepted render."
+  },
+  {
+   "requirement": "solo kitchen-counter sequence",
+   "ad": "ad_220",
+   "complies": true,
+   "evidence": "Played window 00:04–00:10 shows the presenter alone at the kitchen counter with a mug, then a solo smoothie shot; no family table."
+  },
+  {
+   "requirement": "solo kitchen-counter sequence",
+   "ad": "ad_221",
+   "complies": false,
+   "evidence": "Played window shows the shared family meal table (00:05–00:11), the separately booked version."
+  },
+  {
+   "requirement": "shared meal table visibly on screen",
+   "ad": "ad_221",
+   "complies": true,
+   "evidence": "The shared family meal table is on screen from about 00:05 to 00:10 of the played window."
+  },
+  {
+   "requirement": "shared meal table visibly on screen",
+   "ad": "ad_220",
+   "complies": false,
+   "evidence": "Solo kitchen-counter and smoothie shots; no shared meal table in the played window."
+  },
+  {
+   "requirement": "exact E-Tech Electric trim in the artwork itself",
+   "ad": "ad_76",
+   "complies": true,
+   "evidence": "The image shows the van labelled “Renault Kangoo E-Tech Electric”; CTA Book Now."
+  },
+  {
+   "requirement": "exact E-Tech Electric trim in the artwork itself",
+   "ad": "ad_75",
+   "complies": false,
+   "evidence": "Generic “Renault Kangoo Van” artwork and a Learn More CTA."
+  }
+ ]
+}

@@ -1,0 +1,737 @@
+{
+ "_about": "MANUAL INPUT. Visual-requirement verdicts the coding agent reached by viewing the dataset media and the played windows. Read only when no model is called (--no-llm or --replay); each verdict is then labelled 'manual review' in the output. With credentials the vision model (gpt-5.5 on OpenAI, Claude Opus 5.5 on Anthropic) decides instead and this file is not read. Reproducibility risk: it would not cover new media.",
+ "reviews": [
+  {
+   "requirement": "only cleared render of the common storefront photo",
+   "ad": "ad_71",
+   "complies": true,
+   "evidence": "Same Nashik storefront photo; the cleared top-76% render drops the footer that carries the other store address."
+  },
+  {
+   "requirement": "only cleared render of the common storefront photo",
+   "ad": "ad_167",
+   "complies": true,
+   "evidence": "Same Nashik storefront photo; the cleared top-76% render drops the footer that carries the other store address."
+  },
+  {
+   "requirement": "training-story slot needs the forward-facing outdoor running footage",
+   "ad": "ad_200",
+   "complies": true,
+   "evidence": "Played opening 00:00–00:04: forward-facing outdoor running shot with the caption “Signed up for a 5K with my runner sister… accidentally joined training camp”."
+  },
+  {
+   "requirement": "training-story slot needs the forward-facing outdoor running footage",
+   "ad": "ad_201",
+   "complies": false,
+   "evidence": "Played window about 00:31–00:36: race-course and side-profile shots with no training caption."
+  },
+  {
+   "requirement": "team, project or key-level ownership breakdown",
+   "ad": "ad_54",
+   "complies": true,
+   "evidence": "Artwork prints “AI costs. Clearer ownership.” and “See spend by team, project or key where available”; CTA Learn More."
+  },
+  {
+   "requirement": "team, project or key-level ownership breakdown",
+   "ad": "ad_55",
+   "complies": false,
+   "evidence": "Artwork traces spend by provider and model; CTA Request a demo, not Learn More."
+  },
+  {
+   "requirement": "white SKU display is the only approved presentation",
+   "ad": "ad_219",
+   "complies": true,
+   "evidence": "White Air Monarch IV with a navy Swoosh: light upper, contrasting Swoosh."
+  },
+  {
+   "requirement": "white SKU display is the only approved presentation",
+   "ad": "ad_218",
+   "complies": false,
+   "evidence": "All-black Air Monarch IV, not the white SKU."
+  },
+  {
+   "requirement": "introduce the bar with the train rider visibly holding it",
+   "ad": "ad_208",
+   "complies": true,
+   "evidence": "00:00–00:03: a train rider holds and bites the Creme Bar on the subway."
+  },
+  {
+   "requirement": "introduce the bar with the train rider visibly holding it",
+   "ad": "ad_209",
+   "complies": false,
+   "evidence": "Opens on an isolated hand-held pack shot over a blurred train; no rider."
+  },
+  {
+   "requirement": "cleared for the light silver device hero",
+   "ad": "ad_215",
+   "complies": true,
+   "evidence": "Light silver iPhone front-and-back hero."
+  },
+  {
+   "requirement": "cleared for the light silver device hero",
+   "ad": "ad_214",
+   "complies": false,
+   "evidence": "Dark (black) device hero."
+  },
+  {
+   "requirement": "Use a single served cocoa-topped cup",
+   "ad": "ad_102",
+   "complies": true,
+   "evidence": "One Da Hong Pao milk tea with a cocoa-dusted cap and a tea inset; no matcha hero."
+  },
+  {
+   "requirement": "Use a single served cocoa-topped cup",
+   "ad": "ad_101",
+   "complies": false,
+   "evidence": "Two served cups with the green matcha latte as hero."
+  },
+  {
+   "requirement": "provider and model as the dimensions",
+   "ad": "ad_55",
+   "complies": true,
+   "evidence": "Artwork prints “AI spend changed. Know why.” and “Trace changes by provider and model”; CTA Request a demo."
+  },
+  {
+   "requirement": "provider and model as the dimensions",
+   "ad": "ad_54",
+   "complies": false,
+   "evidence": "Artwork uses team, project or key ownership; CTA Learn More, not Request a demo."
+  },
+  {
+   "requirement": "original group-chat problem to be visible before",
+   "ad": "ad_199",
+   "complies": true,
+   "evidence": "Played 00:00–00:05: “Still sorting shifts in the group chat?” over the original group-chat messages, then the prompt."
+  },
+  {
+   "requirement": "original group-chat problem to be visible before",
+   "ad": "ad_198",
+   "complies": false,
+   "evidence": "Played 00:06–00:11: the generated schedule only; the group-chat problem never appears."
+  },
+  {
+   "requirement": "unpriced bring-your-own-phone creative",
+   "ad": "ad_196",
+   "complies": true,
+   "evidence": "Played 00:01–00:05: “Same phones. New plan.” with no price on screen."
+  },
+  {
+   "requirement": "unpriced bring-your-own-phone creative",
+   "ad": "ad_197",
+   "complies": false,
+   "evidence": "Played 00:07–00:11: the $25/mo price card, not the unpriced proposition."
+  },
+  {
+   "requirement": "needs the caption to ask how the exact electric trim fits a route",
+   "ad": "ad_75",
+   "complies": true,
+   "evidence": "Learn More unit; generic Kangoo Van title allowed in the picture; caption asks whether the E-Tech electric fits the route."
+  },
+  {
+   "requirement": "accepts exactly one image",
+   "ad": "ad_34",
+   "complies": true,
+   "evidence": "One image: a real hand holding the dark-red case with the camera cutout visible."
+  },
+  {
+   "requirement": "accepts exactly one image",
+   "ad": "ad_33",
+   "complies": false,
+   "evidence": "Eight-image gallery opening on the multi-colour cover."
+  },
+  {
+   "requirement": "side-on view that makes the position of the blue open-ear clip visible",
+   "ad": "ad_201",
+   "complies": true,
+   "evidence": "Played about 00:31–00:36: side profile with the blue open-ear clip visible while running."
+  },
+  {
+   "requirement": "side-on view that makes the position of the blue open-ear clip visible",
+   "ad": "ad_200",
+   "complies": false,
+   "evidence": "Played opening is forward-facing; no side-on view of the clip."
+  },
+  {
+   "requirement": "“Samsung presents” introduction must be visible",
+   "ad": "ad_195",
+   "complies": true,
+   "evidence": "Played 00:00–00:05: “Samsung presents switchers” opening with the cast."
+  },
+  {
+   "requirement": "“Samsung presents” introduction must be visible",
+   "ad": "ad_194",
+   "complies": false,
+   "evidence": "Played 00:08–00:12: the Fold8 and Quick Share, no “Samsung presents”."
+  },
+  {
+   "requirement": "populated weekly shift schedule",
+   "ad": "ad_198",
+   "complies": true,
+   "evidence": "Played 00:06–00:11: the populated weekly shift schedule and “One schedule the whole team can see”."
+  },
+  {
+   "requirement": "populated weekly shift schedule",
+   "ad": "ad_199",
+   "complies": false,
+   "evidence": "Played 00:00–00:05: the group chat and the prompt only."
+  },
+  {
+   "requirement": "show a working pickup-time choice in the video itself",
+   "ad": "ad_13",
+   "complies": true,
+   "evidence": "00:04–00:07: the working pickup-time selector; order-ahead message at 00:02–00:04."
+  },
+  {
+   "requirement": "show a working pickup-time choice in the video itself",
+   "ad": "ad_12",
+   "complies": false,
+   "evidence": "Caption-only unit: no video, so no pickup-time choice in the video."
+  },
+  {
+   "requirement": "Use the silent graphic cut",
+   "ad": "ad_23",
+   "complies": true,
+   "evidence": "Silent graphic cut: the gift line and “Search Cadbury Secret Santa” are on screen within the first second."
+  },
+  {
+   "requirement": "Use the silent graphic cut",
+   "ad": "ad_21",
+   "complies": false,
+   "evidence": "Opens on the live postal booth with a performer."
+  },
+  {
+   "requirement": "visible cover must be the general edition",
+   "ad": "ad_211",
+   "complies": true,
+   "evidence": "General cover “API Platform Engineering: From API Sprawl to Governed by Default”."
+  },
+  {
+   "requirement": "visible cover must be the general edition",
+   "ad": "ad_210",
+   "complies": false,
+   "evidence": "Cover reads “Platform Engineering for Financial Services”."
+  },
+  {
+   "requirement": "green-sweater discussion shot with the laptop out of frame",
+   "ad": "ad_206",
+   "complies": true,
+   "evidence": "00:00–00:03: the green-sweater engineer at the table, laptop out of frame."
+  },
+  {
+   "requirement": "green-sweater discussion shot with the laptop out of frame",
+   "ad": "ad_207",
+   "complies": false,
+   "evidence": "Opens with the presenter at a laptop, no green-sweater discussion shot."
+  },
+  {
+   "requirement": "maximum 4-second video slot",
+   "ad": "ad_192",
+   "complies": true,
+   "evidence": "Played 00:00–00:03.9 (under 4 s) and shows “Order ahead in the app” at 00:02–00:04."
+  },
+  {
+   "requirement": "actual automation setup dialog and its trigger fields",
+   "ad": "ad_202",
+   "complies": true,
+   "evidence": "Played 00:02.7–00:06.2: the automation setup dialog with its trigger fields."
+  },
+  {
+   "requirement": "actual automation setup dialog and its trigger fields",
+   "ad": "ad_203",
+   "complies": false,
+   "evidence": "Played 00:08.7–00:11.6: generated notes only."
+  },
+  {
+   "requirement": "Start on the card showing several case colors",
+   "ad": "ad_33",
+   "complies": true,
+   "evidence": "Full 8-card gallery: card 1 fans several case colours, card 3 shows the dark-red case in hand."
+  },
+  {
+   "requirement": "Start on the card showing several case colors",
+   "ad": "ad_34",
+   "complies": false,
+   "evidence": "Single stand-alone in-hand tile."
+  },
+  {
+   "requirement": "written anchoring safety headline and model-check caption",
+   "ad": "ad_213",
+   "complies": true,
+   "evidence": "Family-context image with the written “Anchoring furniture keeps homes safer” headline; no tilt demonstration."
+  },
+  {
+   "requirement": "written anchoring safety headline and model-check caption",
+   "ad": "ad_212",
+   "complies": false,
+   "evidence": "Demonstration tilt visual (tipping dresser), excluded from this slot."
+  },
+  {
+   "requirement": "readable example checkout and a visible payment-method list",
+   "ad": "ad_205",
+   "complies": true,
+   "evidence": "00:21–00:26: example checkout with card, AU BECS Direct Debit, WeChat and Alipay listed."
+  },
+  {
+   "requirement": "readable example checkout and a visible payment-method list",
+   "ad": "ad_204",
+   "complies": false,
+   "evidence": "Title cards and a link-creation flow; no checkout or payment-method list."
+  },
+  {
+   "requirement": "presenter visibly at an open laptop",
+   "ad": "ad_207",
+   "complies": true,
+   "evidence": "Opens 00:00–00:04 with the presenter at an open laptop."
+  },
+  {
+   "requirement": "presenter visibly at an open laptop",
+   "ad": "ad_206",
+   "complies": false,
+   "evidence": "Opens on the discussion shot without the laptop."
+  },
+  {
+   "requirement": "shared meal table visibly on screen",
+   "ad": "ad_221",
+   "complies": true,
+   "evidence": "Shared family meal table on screen about 00:05–00:10 of the played window."
+  },
+  {
+   "requirement": "shared meal table visibly on screen",
+   "ad": "ad_220",
+   "complies": false,
+   "evidence": "Solo kitchen-counter and smoothie shots; no shared meal table."
+  },
+  {
+   "requirement": "visible working pickup-time selector",
+   "ad": "ad_193",
+   "complies": true,
+   "evidence": "Full-length play 00:00–00:10 includes the pickup-time selector at 00:04–00:07."
+  },
+  {
+   "requirement": "visible working pickup-time selector",
+   "ad": "ad_192",
+   "complies": false,
+   "evidence": "Played 00:00–00:03.9 only; the selector appears later."
+  },
+  {
+   "requirement": "legible Salted Caramel Creme wrapper in the opening second",
+   "ad": "ad_209",
+   "complies": true,
+   "evidence": "00:00–00:01: close-up of a legible Salted Caramel Creme wrapper."
+  },
+  {
+   "requirement": "legible Salted Caramel Creme wrapper in the opening second",
+   "ad": "ad_208",
+   "complies": false,
+   "evidence": "Opening second is a subway lifestyle shot; wrapper not legible."
+  },
+  {
+   "requirement": "shows the tilted dresser and open drawers",
+   "ad": "ad_212",
+   "complies": true,
+   "evidence": "Image shows the tipping dresser with open drawers and falling objects."
+  },
+  {
+   "requirement": "shows the tilted dresser and open drawers",
+   "ad": "ad_213",
+   "complies": false,
+   "evidence": "Family-context image without the tilted dresser."
+  },
+  {
+   "requirement": "solo kitchen-counter sequence",
+   "ad": "ad_220",
+   "complies": true,
+   "evidence": "Played window 00:04–00:10: presenter alone at the kitchen counter, solo smoothie shot; no family table."
+  },
+  {
+   "requirement": "solo kitchen-counter sequence",
+   "ad": "ad_221",
+   "complies": false,
+   "evidence": "Played window shows the shared family meal table."
+  },
+  {
+   "requirement": "offer explanation in Telugu body copy",
+   "ad": "ad_217",
+   "complies": true,
+   "evidence": "Body copy is in Telugu."
+  },
+  {
+   "requirement": "Fold8 screen explicitly labeled Quick Share",
+   "ad": "ad_194",
+   "complies": true,
+   "evidence": "Played 00:08–00:12: Quick Share labelled on the unfolded Fold8 screen."
+  },
+  {
+   "requirement": "Fold8 screen explicitly labeled Quick Share",
+   "ad": "ad_195",
+   "complies": false,
+   "evidence": "Played 00:00–00:05: cast opening only."
+  },
+  {
+   "requirement": "both matcha presentations together",
+   "ad": "ad_102",
+   "complies": false,
+   "evidence": "Single Da Hong Pao cup; no matcha or green-topped cup."
+  },
+  {
+   "requirement": "purple Payment Links title card to be readable",
+   "ad": "ad_204",
+   "complies": true,
+   "evidence": "Purple title cards, ending “Start selling in minutes with payment links”."
+  },
+  {
+   "requirement": "purple Payment Links title card to be readable",
+   "ad": "ad_205",
+   "complies": false,
+   "evidence": "Creator-to-camera with dashboard and checkout captures; no purple title card."
+  },
+  {
+   "requirement": "caption-only placement",
+   "ad": "ad_12",
+   "complies": true,
+   "evidence": "No attached media; copy carries the pickup-time promise with Install Now."
+  },
+  {
+   "requirement": "cleared only the financial-services PDF",
+   "ad": "ad_210",
+   "complies": true,
+   "evidence": "Cover reads “Platform Engineering for Financial Services”."
+  },
+  {
+   "requirement": "cleared only the financial-services PDF",
+   "ad": "ad_211",
+   "complies": false,
+   "evidence": "General-edition cover."
+  },
+  {
+   "requirement": "all-black shoe shown in the image",
+   "ad": "ad_218",
+   "complies": true,
+   "evidence": "All-black Air Monarch IV."
+  },
+  {
+   "requirement": "all-black shoe shown in the image",
+   "ad": "ad_219",
+   "complies": false,
+   "evidence": "White shoe with navy Swoosh."
+  },
+  {
+   "requirement": "starting monthly price and four-line qualifier",
+   "ad": "ad_197",
+   "complies": true,
+   "evidence": "Played 00:07–00:11: “$25/mo per line for 4 lines” legible."
+  },
+  {
+   "requirement": "starting monthly price and four-line qualifier",
+   "ad": "ad_196",
+   "complies": false,
+   "evidence": "Played 00:01–00:05: “Same phones. New plan.”, no price."
+  },
+  {
+   "requirement": "physical Postal Service sign and the presenter",
+   "ad": "ad_21",
+   "complies": true,
+   "evidence": "00:01–00:05: presenter holds the purple “Send a free gift secretly” board under the Postal Service sign."
+  },
+  {
+   "requirement": "physical Postal Service sign and the presenter",
+   "ad": "ad_23",
+   "complies": false,
+   "evidence": "Animated-only card."
+  },
+  {
+   "requirement": "exact E-Tech Electric trim in the artwork itself",
+   "ad": "ad_76",
+   "complies": true,
+   "evidence": "Artwork shows the van labelled “Renault Kangoo E-Tech Electric”; Book Now; dealer invitation kept."
+  },
+  {
+   "requirement": "generated draft with its Highlights section visible",
+   "ad": "ad_203",
+   "complies": true,
+   "evidence": "Played 00:08.7–00:11.6: the generated release-notes draft with its Highlights section."
+  },
+  {
+   "requirement": "generated draft with its Highlights section visible",
+   "ad": "ad_202",
+   "complies": false,
+   "evidence": "Played 00:02.7–00:06.2: the setup modal only."
+  },
+  {
+   "requirement": "football-season first-app-session explainer",
+   "ad": "ad_64",
+   "complies": true,
+   "evidence": "Copy and media match the required “football-season first-app-session explainer”."
+  },
+  {
+   "requirement": "football-season first-app-session explainer",
+   "ad": "ad_63",
+   "complies": false,
+   "evidence": "Copy and media are a different creative from the required “football-season first-app-session explainer”."
+  },
+  {
+   "requirement": "views-without-conversions creative and copy",
+   "ad": "ad_132",
+   "complies": true,
+   "evidence": "Copy and media match the required “views-without-conversions creative and copy”."
+  },
+  {
+   "requirement": "views-without-conversions creative and copy",
+   "ad": "ad_131",
+   "complies": false,
+   "evidence": "Copy and media are a different creative from the required “views-without-conversions creative and copy”."
+  },
+  {
+   "requirement": "Apple Watch close-up",
+   "ad": "ad_09",
+   "complies": true,
+   "evidence": "Copy and media match the required “Apple Watch close-up”."
+  },
+  {
+   "requirement": "Apple Watch close-up",
+   "ad": "ad_11",
+   "complies": false,
+   "evidence": "Copy and media are a different creative from the required “Apple Watch close-up”."
+  },
+  {
+   "requirement": "first app order browsing wording and visual",
+   "ad": "ad_98",
+   "complies": true,
+   "evidence": "Copy and media match the required “first app order browsing wording and visual”."
+  },
+  {
+   "requirement": "first app order browsing wording and visual",
+   "ad": "ad_97",
+   "complies": false,
+   "evidence": "Copy and media are a different creative from the required “first app order browsing wording and visual”."
+  },
+  {
+   "requirement": "weekend retailer availability multipack video",
+   "ad": "ad_68",
+   "complies": true,
+   "evidence": "Copy and media match the required “weekend retailer availability multipack video”."
+  },
+  {
+   "requirement": "weekend retailer availability multipack video",
+   "ad": "ad_67",
+   "complies": false,
+   "evidence": "Copy and media are a different creative from the required “weekend retailer availability multipack video”."
+  },
+  {
+   "requirement": "early-access drop wording and visual",
+   "ad": "ad_97",
+   "complies": true,
+   "evidence": "Copy and media match the required “early-access drop wording and visual”."
+  },
+  {
+   "requirement": "early-access drop wording and visual",
+   "ad": "ad_98",
+   "complies": false,
+   "evidence": "Copy and media are a different creative from the required “early-access drop wording and visual”."
+  },
+  {
+   "requirement": "Battle Royale first-session explainer",
+   "ad": "ad_63",
+   "complies": true,
+   "evidence": "Copy and media match the required “Battle Royale first-session explainer”."
+  },
+  {
+   "requirement": "Battle Royale first-session explainer",
+   "ad": "ad_64",
+   "complies": false,
+   "evidence": "Copy and media are a different creative from the required “Battle Royale first-session explainer”."
+  },
+  {
+   "requirement": "cost and capacity sizing guide message",
+   "ad": "ad_47",
+   "complies": true,
+   "evidence": "Copy and media match the required “cost and capacity sizing guide message”."
+  },
+  {
+   "requirement": "cost and capacity sizing guide message",
+   "ad": "ad_46",
+   "complies": false,
+   "evidence": "Copy and media are a different creative from the required “cost and capacity sizing guide message”."
+  },
+  {
+   "requirement": "AI factory build and infrastructure guide message",
+   "ad": "ad_46",
+   "complies": true,
+   "evidence": "Copy and media match the required “AI factory build and infrastructure guide message”."
+  },
+  {
+   "requirement": "AI factory build and infrastructure guide message",
+   "ad": "ad_47",
+   "complies": false,
+   "evidence": "Copy and media are a different creative from the required “AI factory build and infrastructure guide message”."
+  },
+  {
+   "requirement": "QuietComfort Coastal Collection headphones creative",
+   "ad": "ad_124",
+   "complies": true,
+   "evidence": "Copy and media match the required “QuietComfort Coastal Collection headphones creative”."
+  },
+  {
+   "requirement": "QuietComfort Coastal Collection headphones creative",
+   "ad": "ad_123",
+   "complies": false,
+   "evidence": "Copy and media are a different creative from the required “QuietComfort Coastal Collection headphones creative”."
+  },
+  {
+   "requirement": "scheduled-post preview wording with checklist",
+   "ad": "ad_61",
+   "complies": true,
+   "evidence": "Copy and media match the required “scheduled-post preview wording with checklist”."
+  },
+  {
+   "requirement": "scheduled-post preview wording with checklist",
+   "ad": "ad_58",
+   "complies": false,
+   "evidence": "Copy and media are a different creative from the required “scheduled-post preview wording with checklist”."
+  },
+  {
+   "requirement": "Country Home play-focused creative",
+   "ad": "ad_51",
+   "complies": true,
+   "evidence": "Copy and media match the required “Country Home play-focused creative”."
+  },
+  {
+   "requirement": "Country Home play-focused creative",
+   "ad": "ad_50",
+   "complies": false,
+   "evidence": "Copy and media are a different creative from the required “Country Home play-focused creative”."
+  },
+  {
+   "requirement": "Cozy Cottage unboxing or gift-focused copy",
+   "ad": "ad_50",
+   "complies": true,
+   "evidence": "Copy and media match the required “Cozy Cottage unboxing or gift-focused copy”."
+  },
+  {
+   "requirement": "Cozy Cottage unboxing or gift-focused copy",
+   "ad": "ad_51",
+   "complies": false,
+   "evidence": "Copy and media are a different creative from the required “Cozy Cottage unboxing or gift-focused copy”."
+  },
+  {
+   "requirement": "Parbhani participating parlour wording and storefront creative",
+   "ad": "ad_72",
+   "complies": true,
+   "evidence": "Copy and media match the required “Parbhani participating parlour wording and storefront creative”."
+  },
+  {
+   "requirement": "Parbhani participating parlour wording and storefront creative",
+   "ad": "ad_71",
+   "complies": false,
+   "evidence": "Copy and media are a different creative from the required “Parbhani participating parlour wording and storefront creative”."
+  },
+  {
+   "requirement": "AirPods Max 2 creative",
+   "ad": "ad_11",
+   "complies": true,
+   "evidence": "Copy and media match the required “AirPods Max 2 creative”."
+  },
+  {
+   "requirement": "AirPods Max 2 creative",
+   "ad": "ad_09",
+   "complies": false,
+   "evidence": "Copy and media are a different creative from the required “AirPods Max 2 creative”."
+  },
+  {
+   "requirement": "first sandbox publish walkthrough copy",
+   "ad": "ad_131",
+   "complies": true,
+   "evidence": "Copy and media match the required “first sandbox publish walkthrough copy”."
+  },
+  {
+   "requirement": "first sandbox publish walkthrough copy",
+   "ad": "ad_132",
+   "complies": false,
+   "evidence": "Copy and media are a different creative from the required “first sandbox publish walkthrough copy”."
+  },
+  {
+   "requirement": "festive get-together multipack video",
+   "ad": "ad_67",
+   "complies": true,
+   "evidence": "Copy and media match the required “festive get-together multipack video”."
+  },
+  {
+   "requirement": "festive get-together multipack video",
+   "ad": "ad_68",
+   "complies": false,
+   "evidence": "Copy and media are a different creative from the required “festive get-together multipack video”."
+  },
+  {
+   "requirement": "Panchvati, Nashik parlour wording and storefront creative",
+   "ad": "ad_71",
+   "complies": true,
+   "evidence": "Copy and media match the required “Panchvati, Nashik parlour wording and storefront creative”."
+  },
+  {
+   "requirement": "Panchvati, Nashik parlour wording and storefront creative",
+   "ad": "ad_72",
+   "complies": false,
+   "evidence": "Copy and media are a different creative from the required “Panchvati, Nashik parlour wording and storefront creative”."
+  },
+  {
+   "requirement": "calendar-first text proof with no checklist",
+   "ad": "ad_58",
+   "complies": true,
+   "evidence": "Copy and media match the required “calendar-first text proof with no checklist”."
+  },
+  {
+   "requirement": "calendar-first text proof with no checklist",
+   "ad": "ad_61",
+   "complies": false,
+   "evidence": "Copy and media are a different creative from the required “calendar-first text proof with no checklist”."
+  },
+  {
+   "requirement": "Coastal Collection open-ear earbuds still",
+   "ad": "ad_123",
+   "complies": true,
+   "evidence": "Copy and media match the required “Coastal Collection open-ear earbuds still”."
+  },
+  {
+   "requirement": "Coastal Collection open-ear earbuds still",
+   "ad": "ad_124",
+   "complies": false,
+   "evidence": "Copy and media are a different creative from the required “Coastal Collection open-ear earbuds still”."
+  },
+  {
+   "requirement": "display only the top 76% of the image",
+   "ad": "ad_71",
+   "complies": true,
+   "evidence": "The signed top-76% crop removes the footer with the Waluj, Sambhajinagar store address; Panchvati copy stays."
+  },
+  {
+   "requirement": "The storefront image must run in full",
+   "ad": "ad_71",
+   "complies": false,
+   "evidence": "The full image shows the Waluj Mahanagar, Sambhajinagar store address, not Panchvati, Nashik, and no crop is approved."
+  },
+  {
+   "requirement": "display only the top 76% of the image",
+   "ad": "ad_188",
+   "complies": true,
+   "evidence": "The signed top-76% crop removes the footer with the Waluj, Sambhajinagar store address; Panchvati copy stays."
+  },
+  {
+   "requirement": "The storefront image must run in full",
+   "ad": "ad_188",
+   "complies": false,
+   "evidence": "The full image shows the Waluj Mahanagar, Sambhajinagar store address, not Panchvati, Nashik, and no crop is approved."
+  },
+  {
+   "requirement": "The dark device hero is the version cleared",
+   "ad": "ad_214",
+   "complies": true,
+   "evidence": "Dark (black) device front-and-back hero, the cleared version."
+  },
+  {
+   "requirement": "The dark device hero is the version cleared",
+   "ad": "ad_215",
+   "complies": false,
+   "evidence": "Light silver device render, which this reservation does not approve."
+  }
+ ]
+}
