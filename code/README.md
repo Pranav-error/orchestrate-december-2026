@@ -1,5 +1,7 @@
 # Campaign budget agent (HackerRank Orchestrate, December 2026)
 
+> Written for the submission. The window closed before it was uploaded, so "submitted" below means the final run's files.
+
 Recommends which ads to fund, where, and how much, for each request in `dataset/marketing_requests.csv`,
 plus creative recommendations, completed and proposed A/B comparisons, cited evidence and a rationale.
 
